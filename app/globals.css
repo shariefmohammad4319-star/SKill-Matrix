@@ -1,0 +1,344 @@
+@import "tailwindcss";
+
+:root {
+  /* Default to light theme (using dark colors) */
+  --text-50: #080b12;
+  --text-100: #0f1624;
+  --text-200: #1f2c47;
+  --text-300: #2e426b;
+  --text-400: #3d588f;
+  --text-500: #4d6eb3;
+  --text-600: #708bc2;
+  --text-700: #94a8d1;
+  --text-800: #b8c5e0;
+  --text-900: #dbe2f0;
+  --text-950: #edf1f7;
+
+  --background-50: #080a12;
+  --background-100: #0f1424;
+  --background-200: #1f2947;
+  --background-300: #2e3d6b;
+  --background-400: #3d528f;
+  --background-500: #4d66b3;
+  --background-600: #7085c2;
+  --background-700: #94a3d1;
+  --background-800: #b8c2e0;
+  --background-900: #dbe0f0;
+  --background-950: #edf0f7;
+
+  --primary-50: #020917;
+  --primary-100: #04122f;
+  --primary-200: #09235d;
+  --primary-300: #0d358c;
+  --primary-400: #1147bb;
+  --primary-500: #1659e9;
+  --primary-600: #447aee;
+  --primary-700: #739bf2;
+  --primary-800: #a2bcf6;
+  --primary-900: #d0defb;
+  --primary-950: #e8eefd;
+
+  --secondary-50: #191001;
+  --secondary-100: #312002;
+  --secondary-200: #634003;
+  --secondary-300: #946005;
+  --secondary-400: #c68006;
+  --secondary-500: #f79f08;
+  --secondary-600: #f9b339;
+  --secondary-700: #fac66b;
+  --secondary-800: #fcd99c;
+  --secondary-900: #fdecce;
+  --secondary-950: #fef5e6;
+
+  --accent-50: #191001;
+  --accent-100: #312002;
+  --accent-200: #634003;
+  --accent-300: #946005;
+  --accent-400: #c68006;
+  --accent-500: #f79f08;
+  --accent-600: #f9b339;
+  --accent-700: #fac66b;
+  --accent-800: #fcd99c;
+  --accent-900: #fdecce;
+  --accent-950: #fef5e6;
+  
+  /* Additional theme variables */
+  --background: var(--background-100);
+  --foreground: var(--text-900);
+  --card: var(--background-50);
+  --card-foreground: var(--text-900);
+  --popover: var(--background-50);
+  --popover-foreground: var(--text-900);
+  --primary: var(--primary-500);
+  --primary-foreground: white;
+  --secondary: var(--secondary-500);
+  --secondary-foreground: white;
+  --muted: var(--background-200);
+  --muted-foreground: var(--text-600);
+  --accent: var(--accent-500);
+  --accent-foreground: white;
+  --destructive: #ef4444;
+  --destructive-foreground: white;
+  --border: var(--background-300);
+  --input: var(--background-300);
+  --ring: var(--primary-500);
+  --chart-1: var(--primary-500);
+  --chart-2: var(--secondary-500);
+  --chart-3: var(--accent-500);
+  --chart-4: var(--primary-300);
+  --chart-5: var(--secondary-300);
+  --radius: 0.75rem;
+  --sidebar: var(--background-100);
+  --sidebar-foreground: var(--text-900);
+  --sidebar-primary: var(--primary-500);
+  --sidebar-primary-foreground: white;
+  --sidebar-accent: var(--accent-500);
+  --sidebar-accent-foreground: white;
+  --sidebar-border: var(--border);
+  --sidebar-ring: var(--ring);
+}
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-script: "Dancing Script", cursive;
+  --font-handwriting: "Caveat", cursive;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  
+  /* Custom theme colors */
+  --color-text-50: var(--text-50);
+  --color-text-100: var(--text-100);
+  --color-text-200: var(--text-200);
+  --color-text-300: var(--text-300);
+  --color-text-400: var(--text-400);
+  --color-text-500: var(--text-500);
+  --color-text-600: var(--text-600);
+  --color-text-700: var(--text-700);
+  --color-text-800: var(--text-800);
+  --color-text-900: var(--text-900);
+  --color-text-950: var(--text-950);
+
+  --color-background-50: var(--background-50);
+  --color-background-100: var(--background-100);
+  --color-background-200: var(--background-200);
+  --color-background-300: var(--background-300);
+  --color-background-400: var(--background-400);
+  --color-background-500: var(--background-500);
+  --color-background-600: var(--background-600);
+  --color-background-700: var(--background-700);
+  --color-background-800: var(--background-800);
+  --color-background-900: var(--background-900);
+  --color-background-950: var(--background-950);
+
+  --color-primary-50: var(--primary-50);
+  --color-primary-100: var(--primary-100);
+  --color-primary-200: var(--primary-200);
+  --color-primary-300: var(--primary-300);
+  --color-primary-400: var(--primary-400);
+  --color-primary-500: var(--primary-500);
+  --color-primary-600: var(--primary-600);
+  --color-primary-700: var(--primary-700);
+  --color-primary-800: var(--primary-800);
+  --color-primary-900: var(--primary-900);
+  --color-primary-950: var(--primary-950);
+
+  --color-secondary-50: var(--secondary-50);
+  --color-secondary-100: var(--secondary-100);
+  --color-secondary-200: var(--secondary-200);
+  --color-secondary-300: var(--secondary-300);
+  --color-secondary-400: var(--secondary-400);
+  --color-secondary-500: var(--secondary-500);
+  --color-secondary-600: var(--secondary-600);
+  --color-secondary-700: var(--secondary-700);
+  --color-secondary-800: var(--secondary-800);
+  --color-secondary-900: var(--secondary-900);
+  --color-secondary-950: var(--secondary-950);
+
+  --color-accent-50: var(--accent-50);
+  --color-accent-100: var(--accent-100);
+  --color-accent-200: var(--accent-200);
+  --color-accent-300: var(--accent-300);
+  --color-accent-400: var(--accent-400);
+  --color-accent-500: var(--accent-500);
+  --color-accent-600: var(--accent-600);
+  --color-accent-700: var(--accent-700);
+  --color-accent-800: var(--accent-800);
+  --color-accent-900: var(--accent-900);
+  --color-accent-950: var(--accent-950);
+}
+
+/* Animation delays */
+.animation-delay-200 {
+  animation-delay: 200ms;
+}
+
+.animation-delay-400 {
+  animation-delay: 400ms;
+}
+
+.animation-delay-600 {
+  animation-delay: 600ms;
+}
+
+.animation-delay-800 {
+  animation-delay: 800ms;
+}
+
+.animation-delay-1000 {
+  animation-delay: 1000ms;
+}
+
+.animation-delay-1200 {
+  animation-delay: 1200ms;
+}
+
+.animation-delay-1500 {
+  animation-delay: 1500ms;
+}
+
+.animation-delay-2000 {
+  animation-delay: 2000ms;
+}
+
+/* Adding animated gradient for "Never Sleeps" text */
+@keyframes gradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.animate-gradient {
+  animation: gradient 3s ease infinite;
+}
+
+/* Adding fade-in animation with delays for split-screen scenarios */
+@keyframes fade-in-scenario {
+  0% {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Custom subtle pulse animation for CTA button */
+@keyframes subtle-glow {
+  0% {
+    box-shadow: 0 4px 6px rgba(233, 104, 29, 0.2);
+    transform: scale(1);
+  }
+  50% {
+    box-shadow: 0 4px 6px rgba(233, 104, 29, 0.2), 0 0 0 4px rgba(233, 104, 29, 0.2);
+    transform: scale(1.01);
+  }
+  100% {
+    box-shadow: 0 4px 6px rgba(233, 104, 29, 0.2), 0 0 0 8px rgba(233, 104, 29, 0);
+    transform: scale(1);
+  }
+}
+
+.animate-subtle-glow {
+  animation: subtle-glow 2s ease-in-out infinite;
+}
+
+/* More subtle glow for navigation buttons */
+@keyframes subtle-glow-nav {
+  0% {
+    box-shadow: 0 2px 4px rgba(233, 104, 29, 0.15);
+    transform: scale(1);
+  }
+  50% {
+    box-shadow: 0 2px 4px rgba(233, 104, 29, 0.15), 0 0 0 3px rgba(233, 104, 29, 0.2);
+    transform: scale(1.01);
+  }
+  100% {
+    box-shadow: 0 2px 4px rgba(233, 104, 29, 0.15), 0 0 0 6px rgba(233, 104, 29, 0);
+    transform: scale(1);
+  }
+}
+
+.animate-subtle-glow-nav {
+  animation: subtle-glow-nav 5.4s ease-in-out infinite;
+}
+
+.delay-200 {
+  animation-delay: 200ms;
+}
+
+.delay-400 {
+  animation-delay: 400ms;
+}
+
+.delay-600 {
+  animation-delay: 600ms;
+}
+
+/* Adding circle drawing animation for €200K+ stats */
+@keyframes drawCircle {
+  0% {
+    stroke-dashoffset: 600;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* Adding fade-in animation for WhatsApp and Voice sections */
+@keyframes fade-in-section {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-section {
+  animation: fade-in-section 1s ease-out forwards;
+  opacity: 0;
+}

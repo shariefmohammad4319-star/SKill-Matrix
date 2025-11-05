@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "ask": [
+      "Read(!/home/sharieffazal4310-gmail-com/Downloads/cliste-website/**)",
+      "Edit(!/home/sharieffazal4310-gmail-com/Downloads/cliste-website/**)"
+    ],
+    "allow": [
+      "Read(/home/sharieffazal4310-gmail-com/Downloads/cliste-website/**)",
+      "Edit(/home/sharieffazal4310-gmail-com/Downloads/cliste-website/**)"
+    ]
+  },
+  "memoryImport": {},
+  "monitoring": {}
+}

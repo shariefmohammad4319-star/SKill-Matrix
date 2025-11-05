@@ -1,0 +1,125 @@
+ATS & SkillMatrix – Project Status and Feature Report 
+
+1. Features Currently in Production 
+
+1.1 ATS Matching 
+
+• Supports multiple resume with single Job Description (JD). 
+• Intelligent AI-based candidate-job matching score provided by the skillmatrix . 
+
+1.2 AI Test Platform 
+
+• Includes MCQ, Voice, Video, and Text-based assessments. 
+• Scoring logic: 
+  - MCQ: 40% weightage 
+  - The Voice (10%) + Video (10%) + Text (80%) components together form the combined 60% weightage of the final evaluation. 
+  - Overall score = (40 + 60) / 100 
+• Automated report generation sent to the Recruiter . 
+• Integration for manual Second interview scheduling via Google Calendar and Microsoft Teams. 
+
+1.3 Test Scheduling 
+
+• Allows manual test scheduling for candidates 48 hours of test accessing . 
+• Includes Schedule Test Dashboard for monitoring candidate test status . 
+
+1.4 External Job Posting 
+
+• Provides public job posting with user registration and login. 
+• Allows recruiters to share public links for external job applications. 
+
+2. Features Developed On Locally : 
+
+2.1 Automated Job Post Creation 
+
+• Automatically generates job postings on the relevant HR dashboard in external job post platform , if he has the account . 
+• Sends notification emails to corresponding HR users , that job post created. 
+
+2.2 Bulk Operations 
+
+• Bulk Resume Download: Allows recruiters to download multiple resumes simultaneously. 
+• Bulk Report + Resume Download: Combines candidate reports and resumes into unified downloadable document. 
+
+2.3 Interview Phase 2 Enhancements 
+
+• Second Phase Interview: Scheduling the interview through Google Calendar , Zoom and Teams . 
+• Interview Completion Status: Allows marking interviews as completed. 
+• Post-Interview Actions: 
+  - On selection: Sends selection invites and requests for document upload. 
+  - On rejection: Sends custom rejection emails with reasons. 
+• Document Verification Flow: 
+  - Candidates upload required documents. 
+  - HR verifies the documents before proceeding. 
+• Offer Letter Management: 
+  - Generates offer letters using predefined editable templates. 
+  - Enables inline editing and customization. 
+  - Includes forms integrated into the offer letter document. 
+  - Sends finalized documents to both candidate and HR. 
+
+3. Current Pending Functionalities 
+
+3.1 Multi-Resume and Multi-JD Integration 
+
+• Required structural changes impacting existing project flows. 
+ 
+• Completed sub-tasks: 
+  1. Resume–JD Matching logic. 
+  2. File display integration in Response Table and Candidate Table. 
+  3. Test Platform – MCQ, voice questions, and URL-based question generation. 
+  4. Bulk Resume download. 
+  5. Bulk merged document download (report + resume). 
+ 
+• Pending sub-tasks: 
+  6. File display in next interview phase. 
+  7. Changes in Interview Scheduling and Offer Letter Preview. 
+  9. Scheduled Test Platform should be updated . 
+  10. Automatic Job Posting final integration , here i should be checking the mulitple job posts  . 
+
+11. Video analysis End to End testing with real time videos  ( N . Raju) 
+
+4. Upcoming Development Requirements 
+
+4.1 JD Creation Module 
+
+• In-app JD creation with document upload functionality. 
+• Job file storage and dashboard view. 
+• JD form builder for recruiters to define job attributes. 
+
+4.2 Search Query Implementation 
+
+• Intelligent search functionality 
+• Query-based filtering and indexing for better performance. 
+
+5. SkillMatrix – Enhancements (For Demo Today) 
+
+5.1 Registration Form Updates 
+
+• Added required validation fields for user registration. 
+
+5.2 Job Posting Enhancements 
+
+• Added meta data preview for public job posting links. 
+
+5.3 Candidate Marking System 
+
+• New applicant evaluation tags: 
+  - Fit / May Be / Not Fit 
+  - Additional Remarks field for HR notes. 
+
+5.4 Automated Interview Scheduling 
+
+• Auto-scheduling of interviews for top-matched candidates (based on matching percentage). 
+• Configurable by recruiters. 
+
+5.5 Test Access Control 
+
+• Displays message if: 
+  - Test already taken by the candidate. 
+  - Test accessed before the scheduled time. 
+
+5.6 Job File Creation Implementation 
+
+• Introduced job file creation and management flow in the SkillMatrix module. 
+
+6. Summary 
+
+This document outlines the current production-ready features, recently developed enhancements, and the set of functionalities currently under development or blocked. The next phase focuses on strengthening the multi-JD handling, offer management automation, and SkillMatrix intelligence improvements 
