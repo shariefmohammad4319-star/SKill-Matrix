@@ -114,7 +114,7 @@ export function GlassmorphismNav() {
         }}
       >
         {/* Main Navigation */}
-        <div className="w-[90vw] max-w-xs md:max-w-4xl mx-auto">
+        <div className="w-[90vw] max-w-xs md:max-w-5xl mx-auto">
           <div className="bg-[var(--background-50)]/80 backdrop-blur-md border border-[var(--background-300)] rounded-full px-4 py-3 md:px-6 md:py-2 shadow-sm">
             <div className="flex items-center justify-between">
               {/* Logo */}

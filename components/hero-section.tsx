@@ -27,19 +27,19 @@ const Play = ({ className = "" }) => (
 
 export function HeroSection() {
   return (
-    <section className="min-h-screen flex items-center justify-center px-4 py-20 relative bg-[var(--background-100)]">
+    <section className="min-h-screen flex items-center justify-center px-4 py-20 relative bg-[var(--background)]">
       <div className="max-w-4xl mx-auto text-center relative z-10 animate-fade-in-hero">
         {/* Badge */}
-        <div className="inline-flex items-center px-4 py-2 rounded-full bg-[var(--primary-500)] backdrop-blur-md border border-[var(--primary-500)] text-white text-sm font-medium mb-8 mt-12 animate-fade-in-badge">
-          <span className="w-2 h-2 bg-white rounded-full mr-2 animate-pulse"></span>
+        <div className="inline-flex items-center px-4 py-2 rounded-full bg-[var(--primary)] backdrop-blur-md border border-[var(--primary)] text-[var(--primary-foreground)] text-sm font-medium mb-8 mt-12 animate-fade-in-badge">
+          <span className="w-2 h-2 bg-[var(--primary-foreground)] rounded-full mr-2 animate-pulse"></span>
           AI-Powered Skills Intelligence Platform
         </div>
 
         {/* Main Heading */}
         <h1 className="text-3xl sm:text-4xl md:text-6xl lg:text-7xl font-bold text-balance mb-6 animate-fade-in-heading leading-tight">
-          <span className="text-[var(--text-900)]">Empowering the</span>
+          <span className="text-[var(--text)]">Empowering the</span>
           <br />
-          <span className="text-[var(--text-900)]">Future of Work With</span>
+          <span className="text-[var(--text)]">Future of Work With</span>
         </h1>
         
         {/* Black Rotating Text Container - Positioned to match subtitle size */}
@@ -48,7 +48,7 @@ export function HeroSection() {
         </div>
 
         {/* Subheading */}
-        <p className="text-base sm:text-xl md:text-2xl text-[var(--text-900)] text-balance max-w-sm sm:max-w-3xl mx-auto mb-8 sm:mb-12 leading-relaxed px-4 sm:px-0 animate-fade-in-subheading font-light">
+        <p className="text-base sm:text-xl md:text-2xl text-[var(--text)] text-balance max-w-sm sm:max-w-3xl mx-auto mb-8 sm:mb-12 leading-relaxed px-4 sm:px-0 animate-fade-in-subheading font-light">
           Everything you need to hire the best talent — all in one simple platform powered by AI.
         </p>
 
@@ -56,7 +56,7 @@ export function HeroSection() {
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-8 sm:mb-16 animate-fade-in-buttons">
           <Button
             size="lg"
-            className="bg-[var(--accent-500)] text-white rounded-full px-8 py-4 text-lg font-medium transition-all duration-300 hover:bg-[var(--accent-500)]/90 hover:scale-105 hover:shadow-lg group cursor-pointer relative overflow-hidden"
+            className="bg-[var(--accent)] text-[var(--accent-foreground)] rounded-full px-8 py-4 text-lg font-medium transition-all duration-300 hover:bg-[var(--accent)]/90 hover:scale-105 hover:shadow-lg group cursor-pointer relative overflow-hidden"
           >
             Request Demo
             <ArrowRight />
@@ -64,39 +64,39 @@ export function HeroSection() {
 
           <Button
             size="lg"
-            className="relative bg-white text-[var(--accent-500)] border border-[var(--accent-500)] rounded-full px-8 py-4 text-lg font-medium transition-all duration-300 hover:bg-white hover:scale-105 group cursor-pointer overflow-hidden"
+            className="relative bg-[var(--background)] text-[var(--accent)] border border-[var(--accent)] rounded-full px-8 py-4 text-lg font-medium transition-all duration-300 hover:bg-[var(--background)] hover:scale-105 group cursor-pointer overflow-hidden"
           >
             <span className="flex items-center transition-all duration-300 group-hover:opacity-0 group-hover:scale-0">
               <Play />
               <span>Watch Demo</span>
             </span>
             <span className="absolute inset-0 flex items-center justify-center opacity-0 scale-0 transition-all duration-300 group-hover:opacity-100 group-hover:scale-100">
-              <Play className="w-10 h-10 text-[var(--accent-500)]" />
+              <Play className="w-10 h-10 text-[var(--accent)]" />
             </span>
           </Button>
         </div>
 
         {/* Trust Indicators */}
         <div className="text-center px-4 hidden sm:block overflow-hidden animate-fade-in-trust">
-          <p className="text-sm text-[var(--text-700)] mb-6">Trusted by leading organizations</p>
+          <p className="text-sm text-[var(--text)]/70 mb-6">Trusted by leading organizations</p>
           <div className="relative overflow-hidden w-full max-w-4xl mx-auto">
             <div className="flex items-center gap-8 opacity-60 hover:opacity-80 transition-all duration-500 animate-slide-left">
               <div className="flex items-center gap-8 whitespace-nowrap">
-                <div className="text-base sm:text-lg font-semibold text-[var(--text-900)]">TechGlobal</div>
-                <div className="text-base sm:text-lg font-semibold text-[var(--text-900)]">InnovateCorp</div>
-                <div className="text-base sm:text-lg font-semibold text-[var(--text-900)]">FutureTech</div>
-                <div className="text-base sm:text-lg font-semibold text-[var(--text-900)]">SkillDriven</div>
-                <div className="text-base sm:text-lg font-semibold text-[var(--text-900)]">TalentFirst</div>
-                <div className="text-base sm:text-lg font-semibold text-[var(--text-900)]">GrowthCo</div>
+                <div className="text-base sm:text-lg font-semibold text-[var(--text)]">TechGlobal</div>
+                <div className="text-base sm:text-lg font-semibold text-[var(--text)]">InnovateCorp</div>
+                <div className="text-base sm:text-lg font-semibold text-[var(--text)]">FutureTech</div>
+                <div className="text-base sm:text-lg font-semibold text-[var(--text)]">SkillDriven</div>
+                <div className="text-base sm:text-lg font-semibold text-[var(--text)]">TalentFirst</div>
+                <div className="text-base sm:text-lg font-semibold text-[var(--text)]">GrowthCo</div>
               </div>
               {/* Duplicate for seamless loop */}
               <div className="flex items-center gap-8 whitespace-nowrap">
-                <div className="text-base sm:text-lg font-semibold text-[var(--text-900)]">TechGlobal</div>
-                <div className="text-base sm:text-lg font-semibold text-[var(--text-900)]">InnovateCorp</div>
-                <div className="text-base sm:text-lg font-semibold text-[var(--text-900)]">FutureTech</div>
-                <div className="text-base sm:text-lg font-semibold text-[var(--text-900)]">SkillDriven</div>
-                <div className="text-base sm:text-lg font-semibold text-[var(--text-900)]">TalentFirst</div>
-                <div className="text-base sm:text-lg font-semibold text-[var(--text-900)]">GrowthCo</div>
+                <div className="text-base sm:text-lg font-semibold text-[var(--text)]">TechGlobal</div>
+                <div className="text-base sm:text-lg font-semibold text-[var(--text)]">InnovateCorp</div>
+                <div className="text-base sm:text-lg font-semibold text-[var(--text)]">FutureTech</div>
+                <div className="text-base sm:text-lg font-semibold text-[var(--text)]">SkillDriven</div>
+                <div className="text-base sm:text-lg font-semibold text-[var(--text)]">TalentFirst</div>
+                <div className="text-base sm:text-lg font-semibold text-[var(--text)]">GrowthCo</div>
               </div>
             </div>
           </div>
@@ -104,29 +104,29 @@ export function HeroSection() {
 
         {/* Mobile Trust Indicators */}
         <div className="text-center px-4 mb-8 sm:hidden overflow-hidden animate-fade-in-trust">
-          <p className="text-sm text-[#111827]/70 mb-6">Trusted by leading organizations</p>
+          <p className="text-sm text-[var(--text)]/70 mb-6">Trusted by leading organizations</p>
           <div className="relative overflow-hidden w-full max-w-sm mx-auto">
             {/* Left blur fade */}
-            <div className="absolute left-0 top-0 w-8 h-full bg-gradient-to-r from-[#F9FAFB] to-transparent z-10 pointer-events-none"></div>
+            <div className="absolute left-0 top-0 w-8 h-full bg-gradient-to-r from-[var(--background)] to-transparent z-10 pointer-events-none"></div>
             {/* Right blur fade */}
-            <div className="absolute right-0 top-0 w-8 h-full bg-gradient-to-l from-[#F9FAFB] to-transparent z-10 pointer-events-none"></div>
+            <div className="absolute right-0 top-0 w-8 h-full bg-gradient-to-l from-[var(--background)] to-transparent z-10 pointer-events-none"></div>
             <div className="flex items-center gap-6 opacity-60 animate-slide-left-mobile">
               <div className="flex items-center gap-6 whitespace-nowrap">
-                <div className="text-sm font-semibold text-[#111827]">TechGlobal</div>
-                <div className="text-sm font-semibold text-[#111827]">InnovateCorp</div>
-                <div className="text-sm font-semibold text-[#111827]">FutureTech</div>
-                <div className="text-sm font-semibold text-[#111827]">SkillDriven</div>
-                <div className="text-sm font-semibold text-[#111827]">TalentFirst</div>
-                <div className="text-sm font-semibold text-[#111827]">GrowthCo</div>
+                <div className="text-sm font-semibold text-[var(--text)]">TechGlobal</div>
+                <div className="text-sm font-semibold text-[var(--text)]">InnovateCorp</div>
+                <div className="text-sm font-semibold text-[var(--text)]">FutureTech</div>
+                <div className="text-sm font-semibold text-[var(--text)]">SkillDriven</div>
+                <div className="text-sm font-semibold text-[var(--text)]">TalentFirst</div>
+                <div className="text-sm font-semibold text-[var(--text)]">GrowthCo</div>
               </div>
               {/* Duplicate for seamless loop */}
               <div className="flex items-center gap-6 whitespace-nowrap">
-                <div className="text-sm font-semibold text-[#111827]">TechGlobal</div>
-                <div className="text-sm font-semibold text-[#111827]">InnovateCorp</div>
-                <div className="text-sm font-semibold text-[#111827]">FutureTech</div>
-                <div className="text-sm font-semibold text-[#111827]">SkillDriven</div>
-                <div className="text-sm font-semibold text-[#111827]">TalentFirst</div>
-                <div className="text-sm font-semibold text-[#111827]">GrowthCo</div>
+                <div className="text-sm font-semibold text-[var(--text)]">TechGlobal</div>
+                <div className="text-sm font-semibold text-[var(--text)]">InnovateCorp</div>
+                <div className="text-sm font-semibold text-[var(--text)]">FutureTech</div>
+                <div className="text-sm font-semibold text-[var(--text)]">SkillDriven</div>
+                <div className="text-sm font-semibold text-[var(--text)]">TalentFirst</div>
+                <div className="text-sm font-semibold text-[var(--text)]">GrowthCo</div>
               </div>
             </div>
           </div>

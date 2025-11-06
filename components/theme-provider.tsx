@@ -12,7 +12,7 @@ export function ThemeProvider({ children, ...props }: ThemeProviderProps) {
       {...props}
       attribute="data-theme"
       defaultTheme="light"
-      themes={['light']}
+      themes={['light', 'dark']}
       enableSystem={false}
     >
       {children}

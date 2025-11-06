@@ -2,10 +2,10 @@
 
 import { useState, useEffect } from "react"
 import { useTheme } from "next-themes"
-import { Sun } from "lucide-react"
+import { Sun, Moon } from "lucide-react"
 
 export function ThemeSwitch() {
-  const { theme } = useTheme()
+  const { theme, setTheme } = useTheme()
   const [mounted, setMounted] = useState(false)
 
   useEffect(() => {
@@ -20,14 +20,21 @@ export function ThemeSwitch() {
     )
   }
 
-  // Since we only support light theme, the switch will always show the sun icon
+  const toggleTheme = () => {
+    setTheme(theme === "light" ? "dark" : "light")
+  }
+
   return (
     <button
-      className="p-2 rounded-full bg-[var(--background-50)]/80 backdrop-blur-md border border-[var(--background-300)] text-[var(--text-900)] hover:bg-[var(--primary-500)]/10 transition-all duration-300 hover:scale-110 flex items-center justify-center"
-      aria-label="Light theme"
-      disabled
+      onClick={toggleTheme}
+      className="p-2 rounded-full bg-[var(--background)]/80 backdrop-blur-md border border-[var(--border)] text-[var(--text)] hover:bg-[var(--primary)]/10 transition-all duration-300 hover:scale-110 flex items-center justify-center"
+      aria-label={theme === "light" ? "Switch to dark theme" : "Switch to light theme"}
     >
-      <Sun size={20} className="text-[var(--text-900)]" />
+      {theme === "light" ? (
+        <Moon size={20} className="text-[var(--text)]" />
+      ) : (
+        <Sun size={20} className="text-[var(--text)]" />
+      )}
     </button>
   )
 }

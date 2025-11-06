@@ -32,9 +32,9 @@ export const TestimonialsColumn = (props: {
             <React.Fragment key={index}>
               {props.testimonials.map(({ text, name, role }, i) => (
                 <div
-                  className="p-4 mb-4 border border-black bg-transparent"
+                  className="p-4 mb-4 border border-[var(--border)] bg-[var(--background)]"
                   style={{
-                    color: "#000",
+                    color: "var(--text)",
                     boxShadow: "none",
                   }}
                   key={i}

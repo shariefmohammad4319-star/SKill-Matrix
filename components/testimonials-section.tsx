@@ -49,15 +49,15 @@ export function TestimonialsSection() {
   ]
 
   return (
-    <section id="testimonials" ref={sectionRef} className="relative pt-16 pb-16 px-4 sm:px-6 lg:px-8 bg-[var(--background-50)]">
+    <section id="testimonials" ref={sectionRef} className="relative pt-16 pb-16 px-4 sm:px-6 lg:px-8 bg-[var(--background)]">
       {/* Grid Background */}
       <div className="absolute inset-0 opacity-10">
         <div
           className="h-full w-full"
           style={{
             backgroundImage: `
-            linear-gradient(rgba(255,255,255,0.1) 1px, transparent 1px),
-            linear-gradient(90deg, rgba(255,255,255,0.1) 1px, transparent 1px)
+            linear-gradient(var(--text)/0.1 1px, transparent 1px),
+            linear-gradient(90deg, var(--text)/0.1 1px, transparent 1px)
           `,
             backgroundSize: "80px 80px",
           }}
@@ -67,15 +67,15 @@ export function TestimonialsSection() {
       <div className="relative max-w-7xl mx-auto">
         {/* Header Section - Keep as user loves it */}
         <div className="text-center mb-16 md:mb-32">
-          <div className="fade-in-element opacity-0 translate-y-8 transition-all duration-1000 ease-out inline-flex items-center gap-2 text-gray-500 text-sm font-medium tracking-wider uppercase mb-6">
-            <div className="w-8 h-px bg-gray-300"></div>
+          <div className="fade-in-element opacity-0 translate-y-8 transition-all duration-1000 ease-out inline-flex items-center gap-2 text-[var(--text)]/50 text-sm font-medium tracking-wider uppercase mb-6">
+            <div className="w-8 h-px bg-[var(--text)]/30"></div>
             Success Stories
-            <div className="w-8 h-px bg-gray-300"></div>
+            <div className="w-8 h-px bg-[var(--text)]/30"></div>
           </div>
-          <h2 className="fade-in-element opacity-0 translate-y-8 transition-all duration-1000 ease-out text-5xl md:text-6xl lg:text-7xl font-light text-gray-900 mb-8 tracking-tight text-balance">
+          <h2 className="fade-in-element opacity-0 translate-y-8 transition-all duration-1000 ease-out text-5xl md:text-6xl lg:text-7xl font-light text-[var(--text)] mb-8 tracking-tight text-balance">
             What HR teams say about Skill Matrix
           </h2>
-          <p className="fade-in-element opacity-0 translate-y-8 transition-all duration-1000 ease-out text-xl text-gray-600 max-w-2xl mx-auto leading-relaxed">
+          <p className="fade-in-element opacity-0 translate-y-8 transition-all duration-1000 ease-out text-xl text-[var(--text)]/60 max-w-2xl mx-auto leading-relaxed">
             Discover how leading organizations are transforming their recruitment with AI-powered hiring tools
           </p>
         </div>
